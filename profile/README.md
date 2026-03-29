@@ -1,7 +1,7 @@
 # About
 
 The Adelaide University Solar Racing Team competes in the Bridgestone
-World Solar Car Challenge, racing from Darwin to Adelaide in a car powered
+World Solar Challenge, racing from Darwin to Adelaide in a car powered
 by only the sun.
 
 # Getting Started with GitHub
